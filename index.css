@@ -1,0 +1,54 @@
+body {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+}  
+
+.red {
+    color: rgb(212, 43, 43);;
+}
+
+
+.white {
+    color: white;
+}
+#image {
+    height: 500px;
+    width: 500px;
+    border: 10px solid rgb(212, 43, 43);
+    border-radius: 50%;
+    transition: transform 0.5s;
+    transform-style: preserve-3d;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    
+}
+#Portfolio {
+    color: rgb(212, 43, 43);
+    margin-bottom: 100px;
+}
+button {
+    padding: 5px;
+    background: black;
+}
+button:hover {
+    background-color: rgb(212, 43, 43);
+    color: white;
+    border: none;
+}
+.button {
+    width: 20px;
+    height: 20px;
+    
+    
+}
+#hireMe {
+    display: block;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: black;
+    color: white;
+    border: 1px solid rgb(212, 43, 43);
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 7px;
+}
