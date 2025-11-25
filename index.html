@@ -1,24 +1,22 @@
-<!DOCTYPE html>
+<!DOCTYPE html>>
 <html>
     <head>
         <link rel="stylesheet" href="index.css">
     </head>
     <body>
-        <div id="text">
-            <h1 id="Portfolio">Portfolio</h1>
-            <h1 class="white">Hello, It's <span class="red">Hamid Ahmadzai</span></h1>
-            
-            <h2 class="white">And I'm a <span class="red">Frontend Developer</span></h2>
-            <h3 class="white">I build responsive, pixel-perfect websites with HTML, CSS and JavaScript</h3>
-            <h3 class="white">— fast delivery and clear communication.</h3>
-            <button id="instagram"><a href="https://www.instagram.com/hamid_10_ahmadzai/?__pwa=1#"><img class="button" src="https://png.pngtree.com/png-clipart/20221019/original/pngtree-instagram-social-platform-icon-png-image_8704818.png" alt="Instagram"></a></button>
-            <button id="facebook"><a href="https://www.facebook.com/hamid.ahmadzai.437769/"><img class="button" src="https://image.similarpng.com/file/similarpng/very-thumbnail/2020/04/Popular-Logo-facebook-icon-png.png" alt="Facebook"></a></button>
-            <button id="linkedin"><a href="https://www.linkedin.com/in/hamid-ahmadzai-624a04399/"><img class="button" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a></button>
-            <button id="twitter"><img class="button" src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></button>
-            <button id="hireMe">Hire ME</button>
+        <div id="inputField">
+            <h1>Metric/Imperial Unit Convertor</h1>
+            <input type="number" id="inputValue">
+            <button id="convertButton" onclick="convertUnits()">Convert</button>
         </div>
-        <div id="pic">
-            <img id="image" src="Naseer_profile.jpg" alt="Hamid Ahmadzai">
+        <div id="outputField">
+            <h2 class="seagreen">Length (Meter/Feet)</h2>
+            <p id="Length-p"></p>
+            <h2 class="seagreen">Volume (Liters/Gallons)</h2>
+            <p id="Volume-p"></p>
+            <h2 class="seagreen">Mass (Kilograms/Pounds)</h2>
+            <p id="Mass-p"></p>
         </div>
+        <script src="index.js"></script>
     </body>
 </html>
